@@ -4,7 +4,7 @@ title: Introduction to Botany (BIOL 1110)
 permalink: /botany2026/
 ---
 ### Syllabus for Fall Semester 2026
-_Last updated November 7, 2026_
+_Last updated November 19, 2026_
 
 {% comment %}
 [Scroll straight to this week in the schedule](#today)
@@ -70,7 +70,7 @@ Monday     | Nov.  9 | **28. Fungi and Lichens**<br/>Chapter 21                 
 Wednesday  | Nov. 11 | **29. Mendelian genetics**<br/>Chapter 15                           | **11. Fungi**
 Friday     | Nov. 13 | **30. Recombination**<br/>Chapter 15                                |
 Monday     | Nov. 16 | **31. Population genetics**<br/>Chapter 17                          |
-Wednesday  | Nov. 18 | **32. Natural selection**<br/>Chapter 17                            | **12. Fossils and genetics**
+Wednesday  | Nov. 18 | **32. Natural selection**<br/>Chapter 17                            | **12. Genetics**
 Friday     | Nov. 20 | **33. Speciation**<br/>Chapter 17                                   | 
 Monday     | Nov. 23 | **THANKSGIVING BREAK**                                              | 
 Wednesday  | Nov. 25 | **THANKSGIVING BREAK**                                              | (no lab Thanksgiving break week)
@@ -79,8 +79,8 @@ Monday     | Nov. 30 | **34. Tropisms and auxin**<br/>Chapter 13                
 Wednesday  | Dec.  2 | **35. Hormones (cont.)**<br/>Chapter 13                             | **13. Climate change**
 Friday     | Dec.  4 | **36. Phytochrome (or how plants tell time)**<br/>Chapter 26        | 
 Monday     | Dec.  7 | **37. Nutrient cycles**<br/>Chapter 26                              | 
-Wednesday  | Dec.  9 | **38. Six Important Angiosperm Families**<br/>                      | **Lab Final**
-Friday     | Dec. 11 | **Last day of class**                                               | 
+Wednesday  | Dec.  9 | **38. Phylogeneny estimation**<br/>                                 | **Lab Final**
+Friday     | Dec. 11 | **Last day of class: topic to be announced**                        | 
 Friday     | Dec. 18 | **FINAL EXAM: 8-10am, MCHU 305** (covers lectures from 10/26 to 12/11, inclusive) | 
 
 {% comment %}
