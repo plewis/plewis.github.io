@@ -4,7 +4,7 @@ title: Introduction to Botany (BIOL 1110)
 permalink: /botany2026/
 ---
 ### Syllabus for Fall Semester 2026
-_Last updated November 30, 2026_
+_Last updated December 10, 2026_
 
 {% comment %}
 [Scroll straight to this week in the schedule](#today)
@@ -80,7 +80,7 @@ Wednesday  | Dec.  2 | **35. Tropisms and auxin**<br/>Chapter 13                
 Friday     | Dec.  4 | **36. Hormones (cont.)**<br/>Chapter 13                             |
 Monday     | Dec.  7 | **37. Phytochrome (or how plants tell time)**<br/>Chapter 26        | 
 Wednesday  | Dec.  9 | **38. Phylogeneny estimation**<br/>                                 | **Lab Final**
-Friday     | Dec. 11 | **39. Topic to be announced**                                       | 
+Friday     | Dec. 11 | **39. Phylogeny (continued)** (plus time for filling out teaching evaluations) | 
 Friday     | Dec. 18 | **FINAL EXAM: 8-10am, MCHU 305** (covers lectures from 10/26 to 12/11, inclusive) [Study Guide](https://plewis.github.io/study-guide-botany-final-exam/)  | 
 
 {% comment %}
