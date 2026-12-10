@@ -81,7 +81,7 @@ Friday     | Dec.  4 | **36. Hormones (cont.)**<br/>Chapter 13                  
 Monday     | Dec.  7 | **37. Phytochrome (or how plants tell time)**<br/>Chapter 26        | 
 Wednesday  | Dec.  9 | **38. Phylogeneny estimation**<br/>                                 | **Lab Final**
 Friday     | Dec. 11 | **39. Topic to be announced**                                       | 
-Friday     | Dec. 18 | **FINAL EXAM: 8-10am, MCHU 305** (covers lectures from 10/26 to 12/11, inclusive) | 
+Friday     | Dec. 18 | **FINAL EXAM: 8-10am, MCHU 305** (covers lectures from 10/26 to 12/11, inclusive) [Study Guide](https://plewis.github.io/study-guide-botany-final-exam/)  | 
 
 {% comment %}
 [Study Guide](/study-guide-botany-final-exam/), [Flash Cards](https://gnetum.eeb.uconn.edu/courses/botany/flash3/flash.html), [Polls](https://gnetum.eeb.uconn.edu/courses/botany/polls3.pdf)
